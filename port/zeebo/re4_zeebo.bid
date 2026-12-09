@@ -1,0 +1,4 @@
+#ifndef RE4_ZEEBO_BID
+#define RE4_ZEEBO_BID
+#define AEECLSID_RE4_ZEEBO 0x06A29004
+#endif

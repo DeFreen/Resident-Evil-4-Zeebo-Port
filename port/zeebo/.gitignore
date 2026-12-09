@@ -1,0 +1,10 @@
+armgcc_*/
+DEVICE/
+generated/
+*.zpk
+*.zpk.report.json
+*.iso
+*.gdi
+*.bin
+__pycache__/
+tools/__pycache__/

@@ -1,0 +1,14 @@
+include "re4_zeebo.bid"
+include "AEEPLPrivs.bid"
+include "CARD0_ACCESS.BID"
+ModRsc { id=6, type=1, data=EncStringRscData(0x03,"RE4 Zeebo") }
+ModRsc { id=7, type=1, data=EncStringRscData(0x03,"Base RE4DC/3DS - plataforma Zeebo") }
+ModRsc { id=8, type=1, data=EncStringRscData(0xff,"0.13.0") }
+ModRsc { id=20, type=1, data=EncStringRscData(0xff,"RE4 Zeebo") }
+Applet {
+    appletid=AEECLSID_RE4_ZEEBO,
+    resbaseid=20,
+    applethostid=0,
+    type=0,
+    privs={ AEEPRIVID_PLFile, AEECLSID_CARD0_ACCESS },
+}
