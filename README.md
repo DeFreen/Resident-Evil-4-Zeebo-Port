@@ -46,7 +46,7 @@ Resumo (passo a passo em [`port/zeebo/README.md`](port/zeebo/README.md)):
 
 ## Créditos e licenças
 
-- Port para Zeebo: DeFreen.
+- Port para Zeebo: DeFreen (Hardwarelandia)
 - Camada ARM / 3DS usada como base: hardwarelandia.
 - [re4dc](https://github.com/lamb2k/re4dc) de lamb2k — CC0 (ver [`LICENSE`](LICENSE));
   README original em [`README.re4dc.md`](README.re4dc.md).
