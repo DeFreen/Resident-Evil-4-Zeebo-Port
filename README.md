@@ -51,8 +51,7 @@ Resumo (passo a passo em [`port/zeebo/README.md`](port/zeebo/README.md)):
 - [re4dc](https://github.com/lamb2k/re4dc) de lamb2k — CC0 (ver [`LICENSE`](LICENSE));
   README original em [`README.re4dc.md`](README.re4dc.md).
 - KallistiOS, pl_mpeg e SH4ZAM: ver [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
-- [miniz](port/zeebo/vendor/miniz) (licença no próprio arquivo) e o stream de áudio
-  adaptado do OpenLara ([`port/zeebo/OPENLARA_LICENSE.txt`](port/zeebo/OPENLARA_LICENSE.txt)).
+- [miniz](port/zeebo/vendor/miniz) (licença no próprio arquivo) 
 
 Resident Evil é marca da Capcom. Projeto de fã, sem fins comerciais e sem relação com a Capcom
 ou a Qualcomm.
